@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SmartSpend</string>
+    <string name="app_tagline">Personal Finance &amp; Expense Analytics</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_budget">Budget Planner</string>
+    <string name="nav_savings">Savings Goals</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_open_drawer">Open navigation menu</string>
+    <string name="cd_add_transaction">Add new transaction</string>
+    <string name="cd_profile_avatar">User profile avatar</string>
+    <string name="cd_hero_background">Financial dashboard banner</string>
+</resources>
